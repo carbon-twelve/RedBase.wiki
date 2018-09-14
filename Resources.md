@@ -1,0 +1,1 @@
+[Synchronous and Asynchronous I/O | Microsoft Docs](https://docs.microsoft.com/en-us/windows/desktop/FileIO/synchronous-and-asynchronous-i-o)
