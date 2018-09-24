@@ -1,1 +1,2 @@
 [Synchronous and Asynchronous I/O | Microsoft Docs](https://docs.microsoft.com/en-us/windows/desktop/FileIO/synchronous-and-asynchronous-i-o)
+[c# - Proper use of the IDisposable interface - Stack Overflow](https://stackoverflow.com/a/538238/9751407)
